@@ -182,7 +182,7 @@ RML uses the property <code>rml:source</code> to define the source for the mappi
 ## How this implementation extends Geotriples
 
 
-Ti diaforetiko kanoume
+
 
 Ti typous arxeiwn support
 
