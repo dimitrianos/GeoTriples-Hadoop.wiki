@@ -176,7 +176,7 @@ rr:predicateObjectMap [
 </code>
 </pre>
 
-RML uses the property <code>rml:source</code> to define the source for the mappings. The source can be a JDBC URL for a relational database, a Shapefile, an XML, JSON or CSV file, in our example the source is Shapefile.
+RML uses the property <code>rml:source</code> to define the source for the mappings. The source can be a JDBC URL for a relational database, a Shapefile, an XML, JSON or CSV file, in our example the source is a Shapefile.
 
 
 
