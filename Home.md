@@ -199,6 +199,7 @@ Assuming git, Maven and Java installed:
 
 <code>
 $ git clone https://github.com/dimitrianos/GeoTriples-Hadoop.git
+$ cd GeoTriples-Hadoop/
 </code>
 
 Diadikasia se debian (paradoxi)
