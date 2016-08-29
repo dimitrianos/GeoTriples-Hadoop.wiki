@@ -176,6 +176,8 @@ rr:predicateObjectMap [
 </code>
 </pre>
 
+RML uses the property <code>rml:source</code>
+
 
 
 
