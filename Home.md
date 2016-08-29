@@ -188,9 +188,14 @@ This implementation offers Geotriples the ability to process big data. Geotriple
 In this version, Geotriples-Hadoop supports two filetypes: ESRI Shapefiles and CSV documents. The processing of ESRI Shapefiles is by means of an external library that extend Hadoop and enable users to read shapefiles placed in HDFS. (Anafora sthn allh biblio8hkh)
 
 ## Installation
-Pos to kanoume build.
-Maven 3
-Java 7
+
+### Prerequisites
+At least:
+* Java version: 7.0
+* Apache Maven: 3.x 
+
+###Quickstart
+Assuming git, Maven and Java installed:
 
 Diadikasia se debian (paradoxi)
 
