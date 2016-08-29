@@ -2,7 +2,7 @@ Welcome to the GeoTriples-Hadoop wiki!
 
 ## The Tool Geotriples
 
-The Tool Geotriples is an open-source tool that publishing geospatial data as Linked Open Geospatial Data. Geotriples is distributed freely according to the Mozilla Public License v2.0 and is available at https://github.com/LinkedEOData/GeoTriples.  
+The tool Geotriples is an open-source tool that publishing geospatial data as Linked Open Geospatial Data. Geotriples is distributed freely according to the Mozilla Public License v2.0 and is available at https://github.com/LinkedEOData/GeoTriples. The tool generates automatically stR2RML and stRML mappings for publishing data that reside in spatially-enabled databases and raw files, and it can process such mapping for producing an RDF graph that follow the GeoSPARQL or any other vocabulary.
 
 
 
