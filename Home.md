@@ -183,6 +183,12 @@ RML uses the property <code>rml:source</code> to define the source for the mappi
 
 This implementation offers Geotriples the ability to process big data. Geotriples process geospatial data and metadata from ESRI Shapefiles, GML, KML, GeoJSON, CSV documents or relational database and publish that data as Linked Open Geospatial Data. This implementation extends Geotriples and enables the ability to process the data stated before over the Apache Hadoop.
 
+### Supported Filetypes
+
+In this version, Geotriples-Hadoop supports two filetypes: ESRI Shapefiles and CSV documents.
+
+
+
 
 
 
