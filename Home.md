@@ -179,7 +179,7 @@ rr:predicateObjectMap [
 RML uses the property <code>rml:source</code> to define the source for the mappings. The source can be a JDBC URL for a relational database, a Shapefile, an XML, JSON or CSV file, in our example the source is a Shapefile (Na poume apo pou to phrame). The iterator property <code>rml:iterator</code> defines the iterating pattern in order to process non-relational structured files. Our example contaims two triples maps: <#AFG_adm1> and <#AFG_adm1_Geometry>. Both triples maps uses an iterator denoted by <code>rml:referenceFormulation></code>, as the base iterator pattern that will be used by the mapping processor module for the generation of the graph. The value of <code>rml:reference</code> property extends the iterator in order to point at an element.
 
 
-How this implementation extends Geotriples
+## How this implementation extends Geotriples
 
 
 Ti diaforetiko kanoume
