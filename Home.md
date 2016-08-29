@@ -16,7 +16,7 @@ An example RML mapping can be the following
 <pre>
 <code>&lt;#AFG_adm1&gt;
 rml:logicalSource [
-  rml:source "/Users/admin/Downloads/AFG_adm_shp/AFG_adm1.shp";
+  rml:source "/AFG_adm_shp/AFG_adm1.shp";
   rml:referenceFormulation ql:SHP;
   rml:iterator "AFG_adm1";
 ];
@@ -117,7 +117,7 @@ rr:predicateObjectMap [
 
 &lt;#AFG_adm1_Geometry&gt;
 rml:logicalSource [
-  rml:source "/Users/admin/Downloads/AFG_adm_shp/AFG_adm1.shp";
+  rml:source "/AFG_adm_shp/AFG_adm1.shp";
   rml:referenceFormulation ql:SHP;
   rml:iterator "AFG_adm1";
 ];
