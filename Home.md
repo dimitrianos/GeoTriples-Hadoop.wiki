@@ -1,6 +1,10 @@
 Welcome to the GeoTriples-Hadoop wiki!
 
-Ti einai to GeoTriples
+The Tool Geotriples
+
+The Tool Geotriples is an open-source tool that publishing geospatial data as Linked Open Geospatial Data. Geotriples is distributed freely according to the Mozilla Public License v2.0 and is available at https://github.com/LinkedEOData/GeoTriples.  
+
+
 
 RML paradeigma
 
