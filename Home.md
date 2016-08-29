@@ -13,7 +13,8 @@ GeoTriples supports an extended version of RML mapping language by extending the
 
 An example RML mapping can be the following
 
-<#AFG_adm1></br>
+<pre>
+<code>&lt;#AFG_adm1&gt;
 rml:logicalSource [
   rml:source "/Users/admin/Downloads/AFG_adm_shp/AFG_adm1.shp";
   rml:referenceFormulation ql:SHP;
@@ -114,7 +115,7 @@ rr:predicateObjectMap [
   ];
 ].
 
-<#AFG_adm1_Geometry>
+&lt;#AFG_adm1_Geometry&gt;
 rml:logicalSource [
   rml:source "/Users/admin/Downloads/AFG_adm_shp/AFG_adm1.shp";
   rml:referenceFormulation ql:SHP;
@@ -172,6 +173,8 @@ rr:predicateObjectMap [
      rrx:argumentMap ( [ rml:reference "the_geom"; ] );
   ];
 ].
+</code>
+</pre>
 
 
 
