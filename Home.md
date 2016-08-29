@@ -181,6 +181,9 @@ RML uses the property <code>rml:source</code> to define the source for the mappi
 
 ## How this implementation extends Geotriples
 
+This implementation offers the ability to Geotriples to process big data.
+
+
 
 
 
