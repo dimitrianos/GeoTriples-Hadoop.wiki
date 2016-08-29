@@ -197,10 +197,12 @@ At least:
 ###Quickstart
 Assuming git, Maven and Java installed:
 
+<pre>
 <code>
 $ git clone https://github.com/dimitrianos/GeoTriples-Hadoop.git
 $ cd GeoTriples-Hadoop/
 </code>
+</pre>
 
 Diadikasia se debian (paradoxi)
 
