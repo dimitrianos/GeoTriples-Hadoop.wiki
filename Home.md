@@ -8,7 +8,7 @@ The tool Geotriples is an open-source tool that publishing geospatial data as Li
 
 ## RML mapping
 
-GeoTriples supports an extended version of RML mapping language by extending the RML processor to address the spatial information. RML is defined as a superset language of R2RML. The strong point of RML, is that is designed to allow the process of data that do not necessarily rely in tables and thus not having an explicit iteration pattern.
+GeoTriples supports the stRML mapping language which is an extended version of RML mapping language. In particular, it extends the RML processor to address the spatial information using the transformation functions. RML is defined as a superset language of R2RML. The strong point of RML, is that is designed to allow the process of data that do not necessarily rely in tables and thus not having an explicit iteration pattern.
 
 
 An example RML mapping can be the following
@@ -181,7 +181,7 @@ RML uses the property <code>rml:source</code> to define the source for the mappi
 
 ## How this implementation extends Geotriples
 
-This implementation offers Geotriples the ability to process big data. Geotriples process geospatial data and metadata from ESRI Shapefiles, GML, KML, GeoJSON, CSV documents or relational database and publish that data as Linked Open Geospatial Data. This implementation extends Geotriples and enables the ability to process the data stated before over the Apache Hadoop.... (To pws mas boh8aei auth h dunatotha... isws otan exoume apotelesmata baloume ena polu mikro paradeigma)
+This implementation offers Geotriples the ability to process big data. GeoTriples process geospatial data and metadata from ESRI Shapefiles, GML, KML, GeoJSON, CSV documents or relational database and publish that data as Linked Open Geospatial Data. This implementation extends GeoTriples and enables the ability to process the aforementioned data types over the Apache Hadoop.... (To pws mas boh8aei auth h dunatotha... isws otan exoume apotelesmata baloume ena polu mikro paradeigma)
 
 ## Supported Filetypes
 
@@ -191,7 +191,7 @@ In this version, Geotriples-Hadoop supports two filetypes: ESRI Shapefiles and C
 
 ### Prerequisites
 At least:
-* Java version: 7.0
+* Java version: 7.0 <-- nomizw xreiazetai java 8 gt to Shapefile module xrisimopoiei java 8
 * Apache Maven: 3.x 
 
 ###Quickstart
@@ -201,6 +201,11 @@ Assuming git, Maven and Java installed:
 <code>
 $ git clone https://github.com/dimitrianos/GeoTriples-Hadoop.git
 $ cd GeoTriples-Hadoop/
+$ mvn package
+<code>
+or
+<code>
+$ mvn package -DskipTests
 </code>
 </pre>
 
