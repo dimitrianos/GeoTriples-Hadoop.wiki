@@ -181,17 +181,17 @@ RML uses the property <code>rml:source</code> to define the source for the mappi
 
 ## How this implementation extends Geotriples
 
-This implementation offers Geotriples the ability to process big data. GeoTriples process geospatial data and metadata from ESRI Shapefiles, GML, KML, GeoJSON, CSV documents or relational database and publish that data as Linked Open Geospatial Data. This implementation extends GeoTriples and enables the ability to process the aforementioned data types over the Apache Hadoop.... (To pws mas boh8aei auth h dunatotha... isws otan exoume apotelesmata baloume ena polu mikro paradeigma)
+This implementation offers Geotriples the ability to process big data. GeoTriples process geospatial data and metadata from ESRI Shapefiles, GML, KML, GeoJSON, CSV documents or relational database and publish that data as Linked Open Geospatial Data. This implementation extends GeoTriples and enables the ability to process the aforementioned data types over the Apache Hadoop.
 
 ## Supported Filetypes
 
-In this version, Geotriples-Hadoop supports two filetypes: ESRI Shapefiles and CSV documents. The processing of ESRI Shapefiles is by means of an external library that extend Hadoop and enable users to read shapefiles placed in HDFS. (Anafora sthn allh biblio8hkh)
+In this version, Geotriples-Hadoop supports two filetypes: ESRI Shapefiles and CSV documents. The processing of ESRI Shapefiles is by means of an external library that extend Hadoop and enable users to read shapefiles placed in HDFS. 
 
 ## Installation
 
 ### Prerequisites
 At least:
-* Java version: 7.0 <-- nomizw xreiazetai java 8 gt to Shapefile module xrisimopoiei java 8
+* Java version: 7.0 
 * Apache Maven: 3.x 
 
 ###Quickstart
@@ -206,8 +206,4 @@ $ hadoop jar target/geotriples-hadoop-version
 </code>
 </pre>
 
-Diadikasia se debian (paradoxi)
-
-An xreiazetai ti configuration prepei na orisei kaneis
-
-Paradoxi oti exoume hadoop cluster stimeno, tote to mono pou prepei na kanoume einai to hadoop jar mplampla
+...
